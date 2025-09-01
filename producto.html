@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Elyscent MX</title>
+
+        <link rel="preload" href="../css/style.css" as="style">
+        <link rel="stylesheet" href="../css/normalize.css">
+        <link rel="stylesheet" href="../css/style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+            rel="stylesheet">
+    </head>
+    <body>
+        <header class="hero">
+            <a href="/html/index.html">
+                <h1 class="hero__titulo">Elyscent MX</h1>
+            </a>
+
+            <nav class="navegacion">
+                <a class="navegacion__enlace"
+                    href="../index.html">Tienda</a>
+                <a class="navegacion__enlace"
+                    href="../hombre.html">Hombre</a>
+                <a class="navegacion__enlace"
+                    href="../mujer.html">Mujeres</a>
+                <a class="navegacion__enlace" href="../sets.html">Sets</a>
+                <a class="navegacion__enlace"
+                    href="../nosotros.html">Nosotros</a>
+            </nav>
+            <!-- Ícono carrito -->
+            <div class="carrito" id="cart-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                    viewBox="0 0 24 24"
+                    fill="none" stroke="#ffffff" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                    <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                    <path d="M17 17h-11v-14h-2" />
+                    <path d="M6 5l14 1l-1 7h-13" />
+                </svg>
+            </div>
+
+            <!-- Carrito modal -->
+            <aside class="cart-modal" id="cart-modal">
+                <div class="cart-header">
+                    <h2>Tu carrito</h2>
+                    <button id="cart-close" class="cart-close-btn"
+                        aria-label="Cerrar carrito">&times;</button>
+                </div>
+                <ul class="cart-items" id="cart-items">
+                    <!-- Se generan items con JS -->
+                </ul>
+                <div class="cart-footer">
+                    <p>Total: <span id="cart-total">$0.00</span></p>
+                    <button class="btn" type="button">Finalizar compra</button>
+                </div>
+            </aside>
+            <div class="cart-backdrop" id="cart-backdrop"></div>
+
+            <!-- Buscador -->
+            <div class="buscador">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                    viewBox="0 0 24 24"
+                    fill="none" stroke="#ffffff" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                    <path d="M21 21l-6 -6" />
+                </svg>
+            </div>
+        </header>
+        <main class="producto-detalle">
+            <div class="producto-imagen">
+                <img id="imagen-producto" src="../Images/jpg_elixir.jpg"
+                    alt="Producto">
+            </div>
+            <div class="producto-info">
+                <h2 id="nombre-producto">JPG Elixir</h2>
+                <p id="descripcion-producto">
+                    Perfume de notas florales y amaderadas, ideal para ocasiones
+                    especiales.
+                </p>
+                <div class="presentaciones">
+                    <button onclick="agregarAlCarrito('5ml')">5ml -
+                        $149</button>
+                    <button onclick="agregarAlCarrito('10ml')">10ml -
+                        $279</button>
+                    <button onclick="agregarAlCarrito('Completo')">Botella
+                        completa - $2,799</button>
+                </div>
+            </div>
+
+            <div class="notas-perfume">
+                <h3>Notas y características</h3>
+                <ul>
+                    <li><strong>Notas de salida:</strong> Bergamota, Limón</li>
+                    <li><strong>Notas de corazón:</strong> Rosa, Jazmín</li>
+                    <li><strong>Notas de fondo:</strong> Sándalo, Vainilla</li>
+                    <li><strong>Duración:</strong> 6-8 horas</li>
+                    <li><strong>Tipo:</strong> Eau de Parfum</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <p>Elyscent MX - Todos los derechos reservados &copy;</p>
+            <div class="footer-bar"></div>
+        </footer>
+        <script src="../js/script.js"></script>
+    </body>
+</html>
